@@ -7,7 +7,7 @@ Welcome to the 2018-2-OSS-E3 wiki!
 
 조영훈 2017311067 whdudgns7321@gmail.com
 
-김근하 2017312897 ht04178@naver.com
+김근하 2017312897 ht0418@naver.com
 
 강보영 2017312548 booing68@naver.com
 
