@@ -1,7 +1,7 @@
 Welcome to the 2018-2-OSS-E3 wiki!
 2018-2-OSS-E3
 
-양승찬 2017312681 / yangseungchan /uvzone@naver.com
+양승찬 2017312681 / yangseungchan / uvzone@naver.com
 
 오세훈 2017312998 / iiVSX / matthew17101@naver.com
 
